@@ -1,27 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="app/style.css">
+    <link rel="stylesheet" href="../app/style.css">
     <title>Apricot</title>
 </head>
 <body class="main">
 <header class="header">
     <div class="header-container">
-        <div class="landing-menu"></div>
-    <img src="assets/kudamitologi.png" alt="Apricot Logo" class="header-logo">
-    <h1 class="header-title">Apricot</h1>
+        <a class="brand" href="index.html" aria-label="Apricot - Beranda">
+            <img src="../assets/kudamitologi.png" alt="" class="header-logo">
+            <span class="header-title">#tomewew</span>
+        </a>
+        <nav class="header-nav" aria-label="Navigasi utama">
+            <a href="sneakers.html" class="nav-link">Sneakers</a>
+            <a href="trail.html" class="nav-link">Trail</a>
+            <a href="running.html" class="nav-link">Running</a>
+            <a href="indoor.html" class="nav-link">Indoor</a>
+        </nav>
+        <div class="header-actions">
+            <form class="search-form" role="search" action="index.html" method="get">
+                <input class="search-input" type="search" name="q" placeholder="Cari produk..." aria-label="Cari produk">
+                <button class="icon-button search-button" type="submit" aria-label="Cari">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </button>
+            </form>
+            <button class="icon-button" type="button" aria-label="Wishlist">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.8 8.7c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"></path>
+                </svg>
+            </button>
+            <button class="icon-button" type="button" aria-label="Keranjang belanja">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path>
+                    <circle cx="10" cy="20" r="1"></circle>
+                    <circle cx="18" cy="20" r="1"></circle>
+                </svg>
+            </button>
+        </div>
     </div>
-    <nav class="header-nav">        
-        <a href="sneakers.html" class="nav-link">Sneakers</a>
-        <a href="trail.html" class="nav-link">Trail</a>
-        <a href="running.html" class="nav-link">Running</a>
-        <a href="indoor.html" class="nav-link">Indoor</a>
-    </nav> 
-    </div> 
-</header>  
+    </header>
+    <main>
+        <section class="hero" aria-label="Apricot running collection">
+            <img src="../assets/main.jpg" alt="Foto orang lagi lari ygy">
+            <div class="hero-caption">
+            </div>
+        </section>
+    </main>
+    <div class="benefits-marquee" role="group" aria-label="Keunggulan MiawTip">
+  <span class="visually-hidden">E-Wallet support, Fee 5%, Cepat dan Mudah, Media Share, 100% Trusted</span>
+  <div class="benefits-marquee-track" aria-hidden="true">
+    <div class="benefits-marquee-group">
+      <span>E-Wallet support</span>
+      <span>Fee 5%</span>
+      <span>Cepat dan Mudah</span>
+      <span>Media Share</span>
+      <span>100% Trusted</span>
+    </div>
+    <div class="benefits-marquee-group benefits-marquee-copy">
+      <span>E-Wallet support</span>
+      <span>Fee 5%</span>
+      <span>Cepat dan Mudah</span>
+      <span>Media Share</span>
+      <span>100% Trusted</span>
+    </div>
+    <div class="benefits-marquee-group benefits-marquee-copy2">
+      <span>E-Wallet support</span>
+      <span>Fee 5%</span>
+      <span>Cepat dan Mudah</span>
+      <span>Media Share</span>
+      <span>100% Trusted</span>
+    </div>
+  </div>
+</div>
 </body>
 </html>
