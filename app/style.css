@@ -1,53 +1,114 @@
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
 .header-container {
-    position: relative;
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 10px;
+    height: 90px;
     background-color: #B1A8A8;
 }
 
 .header-container h2 {
     color: black;
     font-family: 'Lemon', serif;
-    font-size: 1.2rem;
+    font-size: 21px;
+    margin: 0;
 }
 
 .header-logo {
-    width: 70px;        
-    height: 70px;
+    width: 95px;
+    height: 95px;
 }
 
 .navbar {
-    position: absolute;
-    right: 400px;
     display: flex;
-    margin: 0;
-    gap: 30px;
-    justify-content: space-between;
+    gap: 50px;
     align-items: center;
-    background-color: #B1A8A8;
+    margin-left: 150px;
+
 }
 
 .navbar a {
     text-decoration: none;
     color: black;
     font-family: 'Lemon', serif;
-    font-size: 1.2rem;
+    font-size: 21px;
 }
 
-.main-container {
+.search-box, .icon-button {
     position: relative;
+    margin-right: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #887878;
+    border-radius: 12px;
+    height: 52px;
+}
+
+.search-box {
+    width: 260px;
+    padding: 0 12px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.search-box img, .icon-button img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.icon-button {
+    width: 50px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 190px;
 }
 
 .main-content {
+    position: relative;   
     width: 100%;
-    height: 100%;
+    height: 680px;        
+    background: #ccc;
 }
 
 .main-content img {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: 680px;
+    height: 100%;         
     object-fit: cover;
+    animation: fade 6s linear infinite;
+}
+
+.main-content img:nth-child(1) {
+    animation-delay: -1s; 
+}
+
+.main-content img:nth-child(2) {
+    animation-delay: 2s;
+}
+
+@keyframes fade {
+    0%     { opacity: 0; }
+    16.67% { opacity: 1; }
+    50%    { opacity: 1; }
+    66.67% { opacity: 0; }
+    100%   { opacity: 0; }
 }
 
 .marquee {
