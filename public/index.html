@@ -5,79 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="../app/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
     <title>Apricot</title>
 </head>
 <body class="main">
-<header class="header">
+<header>
     <div class="header-container">
-        <a class="brand" href="index.html" aria-label="Apricot - Beranda">
-            <img src="../assets/kudamitologi.png" alt="" class="header-logo">
-            <span class="header-title">#tomewew</span>
-        </a>
-        <nav class="header-nav" aria-label="Navigasi utama">
-            <a href="sneakers.html" class="nav-link">Sneakers</a>
-            <a href="trail.html" class="nav-link">Trail</a>
-            <a href="running.html" class="nav-link">Running</a>
-            <a href="indoor.html" class="nav-link">Indoor</a>
-        </nav>
-        <div class="header-actions">
-            <form class="search-form" role="search" action="index.html" method="get">
-                <input class="search-input" type="search" name="q" placeholder="Cari produk..." aria-label="Cari produk">
-                <button class="icon-button search-button" type="submit" aria-label="Cari">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
-                        <path d="m16 16 5 5"></path>
-                    </svg>
-                </button>
-            </form>
-            <button class="icon-button" type="button" aria-label="Wishlist">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M20.8 8.7c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"></path>
-                </svg>
-            </button>
-            <button class="icon-button" type="button" aria-label="Keranjang belanja">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path>
-                    <circle cx="10" cy="20" r="1"></circle>
-                    <circle cx="18" cy="20" r="1"></circle>
-                </svg>
-            </button>
+        <img src="../assets/kudamitologi.png" alt="logo apricot" class="header-logo">
+        <h2>Apricot</h2>
+        <div class="navbar">
+            <a href="../sneakers.html">Sneakers</a>
+            <a href="../trail.html">Trail</a>
+            <a href="../running.html">Running</a>
+            <a href="../indoor.html">Indoor</a>
         </div>
     </div>
-    </header>
-    <main>
-        <section class="hero" aria-label="Apricot running collection">
-            <img src="../assets/main.jpg" alt="Foto orang lagi lari ygy">
-            <div class="hero-caption">
-            </div>
-        </section>
-    </main>
-    <div class="benefits-marquee" role="group" aria-label="Keunggulan MiawTip">
-  <span class="visually-hidden">E-Wallet support, Fee 5%, Cepat dan Mudah, Media Share, 100% Trusted</span>
-  <div class="benefits-marquee-track" aria-hidden="true">
-    <div class="benefits-marquee-group">
-      <span>E-Wallet support</span>
-      <span>Fee 5%</span>
-      <span>Cepat dan Mudah</span>
-      <span>Media Share</span>
-      <span>100% Trusted</span>
+</header>
+
+<main class="main-container">
+    <div class="main-content">
+        <img src="../assets/main2.jpg" alt="main picture">
     </div>
-    <div class="benefits-marquee-group benefits-marquee-copy">
-      <span>E-Wallet support</span>
-      <span>Fee 5%</span>
-      <span>Cepat dan Mudah</span>
-      <span>Media Share</span>
-      <span>100% Trusted</span>
+
+    <div class="marquee">
+    <div class="marquee-track">
+        <div class="marquee-content">
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+        </div>
+
+        <div class="marquee-content" aria-hidden="true">
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+        </div>
     </div>
-    <div class="benefits-marquee-group benefits-marquee-copy2">
-      <span>E-Wallet support</span>
-      <span>Fee 5%</span>
-      <span>Cepat dan Mudah</span>
-      <span>Media Share</span>
-      <span>100% Trusted</span>
-    </div>
-  </div>
 </div>
+</main>
 </body>
 </html>
