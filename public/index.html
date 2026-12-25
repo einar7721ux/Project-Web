@@ -1,27 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="app/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../app/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
     <title>Apricot</title>
 </head>
 <body class="main">
-<header class="header">
+
+<header class="main-header">
     <div class="header-container">
-        <div class="landing-menu"></div>
-    <img src="assets/kudamitologi.png" alt="Apricot Logo" class="header-logo">
-    <h1 class="header-title">Apricot</h1>
+        <img src="../assets/kudamitologi.png" alt="logo apricot" class="header-logo">
+
+        <h2 class="text-logo">Apricot</h2>
+        
+        <div class="navbar">
+
+            <div class="nav-item">
+                <a href="../sneakers.html" class="nav-link">Sneakers</a>
+                <div class="dropdown-menu">
+                    <a href="#">Lifestyle</a>
+                    <a href="#">Basketball</a>
+                    <a href="#">Classic</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="../trail.html" class="nav-link">Trail</a>
+                <div class="dropdown-menu">
+                    <a href="#">Mountain trail</a>
+                    <a href="#">Hiking</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="../running.html" class="nav-link">Running</a>
+                <div class="dropdown-menu">
+                    <a href="#">Road Running</a>
+                    <a href="#">Marathon</a>
+                    <a href="#">Daily Running</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="../indoor.html" class="nav-link">Indoor</a>
+                <div class="dropdown-menu">
+                    <a href="#">Futsal</a>
+                    <a href="#">Badminton</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-actions">
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <img src="../assets/Search.png" alt="search icon">
+        </div>
+
+        <a href="wishlist.html" class="icon-button">
+            <img src="../assets/wishlist.png" alt="wishlist icon">
+        </a>
+
+        <a href="cart.html" class="icon-button">
+            <img src="../assets/cart.png" alt="cart icon">
+        </a>
     </div>
-    <nav class="header-nav">        
-        <a href="sneakers.html" class="nav-link">Sneakers</a>
-        <a href="trail.html" class="nav-link">Trail</a>
-        <a href="running.html" class="nav-link">Running</a>
-        <a href="indoor.html" class="nav-link">Indoor</a>
-    </nav> 
-    </div> 
-</header>  
+</header>
+
+<main class="main-container">
+    <div class="main-content">
+        <img src="../assets/mainhd.jpeg" class="main-image" alt="main picture">
+        <img src="../assets/mainpantofel.jpeg" alt="main picture">
+    </div>
+
+    <div class="marquee">
+    <div class="marquee-track">
+        <div class="marquee-content">
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+        </div>
+
+        <div class="marquee-content" aria-hidden="true">
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+            <span>Be Classy!</span>
+        </div>
+    </div>
+    
+    <section class="home-category-section">
+        <div class="home-category-grid">
+
+            <a href="../sneakers.html" class="home-image-link">
+                <img src="../assets/kotak1.png"alt="Sneakers">
+            </a>
+            <a href="../trail.html" class="home-image-link">
+                <img src="../assets/kotak2.png" alt="Trail Shoes">
+            </a>
+            <a href="../running.html" class="home-image-link">
+                <img src="../assets/kotak3.png" alt="Running Shoes">
+            </a>
+
+        </div>
+    </section>
+
+    <section class="home-release-section">
+        <h2 class="home-section-title">New Release</h2>
+        <div class="home-release-grid">
+
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak4.png" alt="New Release 1">
+            </a>
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak5.png" alt="New Release 2">
+            </a>
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak6.png" alt="New Release 3">
+            </a>
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak7.png" alt="New Release 4">
+            </a>
+
+        </div>
+    </section>
+
+    <section class="home-message-section">
+        <h1>Make it simple</h1>
+        <p>
+            keep thing simple, but never make them meaningless.
+        </p>
+    </section>
+
+    <section class="home-feature-section">
+        <div class="home-feature-grid">
+
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak8.png" alt="Apricot Collection 1">
+            </a>
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak9.png" alt="Apricot Collection 2">
+            </a>
+            <a href="#" class="home-image-link">
+                <img src="../assets/kotak10.png" alt="Apricot Collection 3">
+            </a>
+
+        </div>
+    </section>
+</div>
+</main>
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-top">
+            <div class="footer-column">
+                <h3>NEWS DAN UPDATE</h3>
+                <a href="#">Community</a>
+                <a href="#">Product Knowledge</a>
+            </div>
+            <div class="footer-column">
+                <h3>CATEGORY</h3>
+                <a href="#">Trail Run</a>
+                <a href="#">Sport Style</a>
+                <a href="#">Indoor</a>
+                <a href="#">Speed</a>
+                <a href="#">Sneakers</a>
+            </div>
+            <div class="footer-column">
+                <h3>CUSTOMER CARE</h3>
+                <a href="#">Size Guide</a>
+                <a href="#">Cara Pemesanan</a>
+                <a href="#">Kebijakan Pengembalian</a>
+                <a href="#">Informasi Pengiriman</a>
+                <a href="#">Track Your Order</a>
+            </div>
+            <div class="footer-column">
+                <h3>ABOUT APRICOT</h3>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Stores</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-address">
+                <h3>ADDRESS</h3>
+                <p>
+                    Rumah Fahmi deket rumah raja, disamping rumah hafidz
+                </p>
+                <a href="#" class="footer-contact">
+                    GET IN TOUCH
+                </a>
+            </div>
+            <div class="footer-payment">
+                <h3>METODE PEMBAYARAN</h3>
+                <div class="payment-list">
+                    <img src="../assets/Pembayaran.png" alt="Metode Pembayaran">
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
 </body>
 </html>
